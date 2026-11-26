@@ -1,0 +1,939 @@
+section,group,method,measure,value
+clean,all women,mean,n,134
+clean,all women,mean,rmse,3.1737371943532398
+clean,all women,mean,mae,2.2358860710563198
+clean,all women,mean,median_error,1.720779220779221
+clean,all women,mean,bias,0.026394931523190064
+clean,all women,mean,within_1,0.3358208955223881
+clean,all women,mean,within_2,0.5895522388059702
+clean,all women,mean,within_3,0.7238805970149254
+clean,all women,mean,rmse_low,2.4676113070377776
+clean,all women,mean,rmse_high,3.9659953868930864
+clean,all women,mean,difference,0.0
+clean,all women,mean,difference_low,0.0
+clean,all women,mean,difference_high,0.0
+clean,all women,mean,verdict,reference
+clean,all women,median,n,134
+clean,all women,median,rmse,3.1540071645495438
+clean,all women,median,mae,2.208955223880597
+clean,all women,median,median_error,2.0
+clean,all women,median,bias,-0.12686567164179105
+clean,all women,median,within_1,0.417910447761194
+clean,all women,median,within_2,0.6492537313432836
+clean,all women,median,within_3,0.7985074626865671
+clean,all women,median,rmse_low,2.4407054117378895
+clean,all women,median,rmse_high,3.983179418786615
+clean,all women,median,difference,-0.01973002980369598
+clean,all women,median,difference_low,-0.17568565655362722
+clean,all women,median,difference_high,0.12052634319206813
+clean,all women,median,verdict,no detectable difference
+clean,all women,population_mean,n,134
+clean,all women,population_mean,rmse,3.9579126710434958
+clean,all women,population_mean,mae,2.700835254621203
+clean,all women,population_mean,median_error,2.2608401084010836
+clean,all women,population_mean,bias,-0.08244347368846862
+clean,all women,population_mean,within_1,0.22388059701492538
+clean,all women,population_mean,within_2,0.4626865671641791
+clean,all women,population_mean,within_3,0.6791044776119403
+clean,all women,population_mean,rmse_low,2.9299817312030303
+clean,all women,population_mean,rmse_high,5.183000642359599
+clean,all women,population_mean,difference,0.784175476690256
+clean,all women,population_mean,difference_low,0.10166025940784165
+clean,all women,population_mean,difference_high,1.4064178239595744
+clean,all women,population_mean,verdict,worse than the reference
+clean,all women,model_logged,n,134
+clean,all women,model_logged,rmse,3.1775738878633444
+clean,all women,model_logged,mae,2.122395492790863
+clean,all women,model_logged,median_error,1.5043780372258073
+clean,all women,model_logged,bias,0.026614436672241226
+clean,all women,model_logged,within_1,0.3880597014925373
+clean,all women,model_logged,within_2,0.6119402985074627
+clean,all women,model_logged,within_3,0.753731343283582
+clean,all women,model_logged,rmse_low,2.380039644095612
+clean,all women,model_logged,rmse_high,4.139944077779569
+clean,all women,model_logged,difference,0.0038366935101046273
+clean,all women,model_logged,difference_low,-0.2938793751733333
+clean,all women,model_logged,difference_high,0.2862720144563144
+clean,all women,model_logged,verdict,no detectable difference
+clean,all women,model_missed_possible,n,134
+clean,all women,model_missed_possible,rmse,3.17752384658918
+clean,all women,model_missed_possible,mae,2.124170120830125
+clean,all women,model_missed_possible,median_error,1.506397686421776
+clean,all women,model_missed_possible,bias,0.036941998391211164
+clean,all women,model_missed_possible,within_1,0.3880597014925373
+clean,all women,model_missed_possible,within_2,0.6119402985074627
+clean,all women,model_missed_possible,within_3,0.753731343283582
+clean,all women,model_missed_possible,rmse_low,2.3815098920741598
+clean,all women,model_missed_possible,rmse_high,4.138799419294445
+clean,all women,model_missed_possible,difference,0.0037866522359402133
+clean,all women,model_missed_possible,difference_low,-0.29288927007139526
+clean,all women,model_missed_possible,difference_high,0.28572124431511575
+clean,all women,model_missed_possible,verdict,no detectable difference
+clean,all women,model_logged,closed_form_mean_abs_difference,0.005085750116262335
+clean,all women,model_logged,closed_form_max_abs_difference,0.044380460450707204
+clean by history length,2 to 5,model_logged,n,28
+clean by history length,2 to 5,model_logged,rmse_mean,3.581594262380576
+clean by history length,2 to 5,model_logged,rmse,3.290220676744813
+clean by history length,2 to 5,model_logged,rmse_low,2.039507060911778
+clean by history length,2 to 5,model_logged,rmse_high,4.51552846913291
+clean by history length,2 to 5,model_logged,difference,-0.29137358563576266
+clean by history length,2 to 5,model_logged,difference_low,-0.8101829210438177
+clean by history length,2 to 5,model_logged,difference_high,0.44795658299424684
+clean by history length,2 to 5,model_logged,verdict,no detectable difference
+clean by history length,6 to 11,model_logged,n,51
+clean by history length,6 to 11,model_logged,rmse_mean,3.7500912253956167
+clean by history length,6 to 11,model_logged,rmse,3.9355865219164827
+clean by history length,6 to 11,model_logged,rmse_low,2.399433076962035
+clean by history length,6 to 11,model_logged,rmse_high,5.672262891759957
+clean by history length,6 to 11,model_logged,difference,0.18549529652086605
+clean by history length,6 to 11,model_logged,difference_low,-0.33579579849191726
+clean by history length,6 to 11,model_logged,difference_high,0.6076610445697318
+clean by history length,6 to 11,model_logged,verdict,no detectable difference
+clean by history length,12 or more,model_logged,n,55
+clean by history length,12 or more,model_logged,rmse_mean,2.2292606166615356
+clean by history length,12 or more,model_logged,rmse,2.174013444912473
+clean by history length,12 or more,model_logged,rmse_low,1.6996577092704876
+clean by history length,12 or more,model_logged,rmse_high,2.607166683997997
+clean by history length,12 or more,model_logged,difference,-0.055247171749062574
+clean by history length,12 or more,model_logged,difference_low,-0.2704338302595163
+clean by history length,12 or more,model_logged,difference_high,0.165838237209682
+clean by history length,12 or more,model_logged,verdict,no detectable difference
+clean by regularity,0 to 1,model_logged,n,38
+clean by regularity,0 to 1,model_logged,rmse_mean,3.0164374436370354
+clean by regularity,0 to 1,model_logged,rmse,2.738667946591512
+clean by regularity,1.5 to 2,model_logged,n,44
+clean by regularity,1.5 to 2,model_logged,rmse_mean,2.4735095697858602
+clean by regularity,1.5 to 2,model_logged,rmse,2.391207712936667
+clean by regularity,2.5 to 3,model_logged,n,21
+clean by regularity,2.5 to 3,model_logged,rmse_mean,2.2339590827898563
+clean by regularity,2.5 to 3,model_logged,rmse,1.9080547797185008
+clean by regularity,more than 3,model_logged,n,31
+clean by regularity,more than 3,model_logged,rmse_mean,4.507937154707002
+clean by regularity,more than 3,model_logged,rmse,4.885603188707357
+missed logs,B/history_only,mean,n,2666
+missed logs,B/history_only,mean,rmse,5.580585055607876
+missed logs,B/history_only,mean,mae,4.0040849478044755
+missed logs,B/history_only,mean,median_error,3.0
+missed logs,B/history_only,mean,bias,2.557537491270731
+missed logs,B/history_only,mean,within_1,0.20255063765941486
+missed logs,B/history_only,mean,within_2,0.3784696174043511
+missed logs,B/history_only,mean,within_3,0.5236309077269318
+missed logs,B/history_only,mean,rmse_low,5.13196938704618
+missed logs,B/history_only,mean,rmse_high,6.035669473283765
+missed logs,B/history_only,mean,difference,0.0
+missed logs,B/history_only,mean,difference_low,0.0
+missed logs,B/history_only,mean,difference_high,0.0
+missed logs,B/history_only,mean,verdict,reference
+missed logs,B/history_only,median,n,2666
+missed logs,B/history_only,median,rmse,4.230389201740136
+missed logs,B/history_only,median,mae,2.5782070517629405
+missed logs,B/history_only,median,median_error,2.0
+missed logs,B/history_only,median,bias,0.5665791447861965
+missed logs,B/history_only,median,within_1,0.4144786196549137
+missed logs,B/history_only,median,within_2,0.6095273818454614
+missed logs,B/history_only,median,within_3,0.7663165791447862
+missed logs,B/history_only,median,rmse_low,3.6374698792853986
+missed logs,B/history_only,median,rmse_high,4.8654541597602625
+missed logs,B/history_only,median,difference,-1.3501958538677394
+missed logs,B/history_only,median,difference_low,-1.693799686856459
+missed logs,B/history_only,median,difference_high,-1.0061569998364444
+missed logs,B/history_only,median,verdict,beats the reference
+missed logs,B/history_only,population_mean,n,2666
+missed logs,B/history_only,population_mean,rmse,4.556131757488485
+missed logs,B/history_only,population_mean,mae,3.7308974109779878
+missed logs,B/history_only,population_mean,median_error,3.6157855547282196
+missed logs,B/history_only,population_mean,bias,2.253531935601944
+missed logs,B/history_only,population_mean,within_1,0.11852963240810202
+missed logs,B/history_only,population_mean,within_2,0.2565641410352588
+missed logs,B/history_only,population_mean,within_3,0.390847711927982
+missed logs,B/history_only,population_mean,rmse_low,3.863923520617508
+missed logs,B/history_only,population_mean,rmse_high,5.444894224023195
+missed logs,B/history_only,population_mean,difference,-1.0244532981193908
+missed logs,B/history_only,population_mean,difference_low,-1.6860697718645135
+missed logs,B/history_only,population_mean,difference_high,-0.2832429045900323
+missed logs,B/history_only,population_mean,verdict,beats the reference
+missed logs,B/history_only,model_logged,n,2666
+missed logs,B/history_only,model_logged,rmse,3.18347266944065
+missed logs,B/history_only,model_logged,mae,2.124445745895662
+missed logs,B/history_only,model_logged,median_error,1.505914363266081
+missed logs,B/history_only,model_logged,bias,0.01738831892199371
+missed logs,B/history_only,model_logged,within_1,0.3893473368342086
+missed logs,B/history_only,model_logged,within_2,0.6065266316579144
+missed logs,B/history_only,model_logged,within_3,0.7543135783945987
+missed logs,B/history_only,model_logged,rmse_low,2.386998063409366
+missed logs,B/history_only,model_logged,rmse_high,4.147556973999314
+missed logs,B/history_only,model_logged,difference,-2.3971123861672257
+missed logs,B/history_only,model_logged,difference_low,-3.0760838991607202
+missed logs,B/history_only,model_logged,difference_high,-1.6502062830442568
+missed logs,B/history_only,model_logged,verdict,beats the reference
+missed logs,B/history_only,model_missed_possible,n,2666
+missed logs,B/history_only,model_missed_possible,rmse,3.8919032134991403
+missed logs,B/history_only,model_missed_possible,mae,3.163964941003342
+missed logs,B/history_only,model_missed_possible,median_error,2.7529314760977144
+missed logs,B/history_only,model_missed_possible,bias,2.1636705192399317
+missed logs,B/history_only,model_missed_possible,within_1,0.13728432108027006
+missed logs,B/history_only,model_missed_possible,within_2,0.31545386346586646
+missed logs,B/history_only,model_missed_possible,within_3,0.559264816204051
+missed logs,B/history_only,model_missed_possible,rmse_low,3.3506179501621807
+missed logs,B/history_only,model_missed_possible,rmse_high,4.549412408448591
+missed logs,B/history_only,model_missed_possible,difference,-1.6886818421087355
+missed logs,B/history_only,model_missed_possible,difference_low,-2.089269014454065
+missed logs,B/history_only,model_missed_possible,difference_high,-1.250671138146534
+missed logs,B/history_only,model_missed_possible,verdict,beats the reference
+missed logs,B/history_only,model_logged,datasets_won,20
+missed logs,B/history_only,model_missed_possible,datasets_won,20
+missed logs against median,B/history_only,model_logged,rmse,3.18347266944065
+missed logs against median,B/history_only,model_logged,rmse_low,2.386998063409366
+missed logs against median,B/history_only,model_logged,rmse_high,4.147556973999314
+missed logs against median,B/history_only,model_logged,difference,-1.0469165322994862
+missed logs against median,B/history_only,model_logged,difference_low,-1.6486458809029454
+missed logs against median,B/history_only,model_logged,difference_high,-0.4904970976645851
+missed logs against median,B/history_only,model_logged,verdict,beats the reference
+missed logs against median,B/history_only,model_missed_possible,rmse,3.8919032134991403
+missed logs against median,B/history_only,model_missed_possible,rmse_low,3.3506179501621807
+missed logs against median,B/history_only,model_missed_possible,rmse_high,4.549412408448591
+missed logs against median,B/history_only,model_missed_possible,difference,-0.33848598824099607
+missed logs against median,B/history_only,model_missed_possible,difference_low,-0.7948632304293636
+missed logs against median,B/history_only,model_missed_possible,difference_high,0.08881438108257571
+missed logs against median,B/history_only,model_missed_possible,verdict,no detectable difference
+missed logs,B/anywhere,mean,n,2649
+missed logs,B/anywhere,mean,rmse,9.85260490360055
+missed logs,B/anywhere,mean,mae,5.880240331140441
+missed logs,B/anywhere,mean,median_error,3.1818181818181834
+missed logs,B/anywhere,mean,bias,-0.028667431792665492
+missed logs,B/anywhere,mean,within_1,0.19026047565118911
+missed logs,B/anywhere,mean,within_2,0.3552283880709702
+missed logs,B/anywhere,mean,within_3,0.48659871649679126
+missed logs,B/anywhere,mean,rmse_low,9.219470177678692
+missed logs,B/anywhere,mean,rmse_high,10.46044136348894
+missed logs,B/anywhere,mean,difference,0.0
+missed logs,B/anywhere,mean,difference_low,0.0
+missed logs,B/anywhere,mean,difference_high,0.0
+missed logs,B/anywhere,mean,verdict,reference
+missed logs,B/anywhere,median,n,2649
+missed logs,B/anywhere,median,rmse,9.843212177539653
+missed logs,B/anywhere,median,mae,4.828992072480181
+missed logs,B/anywhere,median,median_error,2.0
+missed logs,B/anywhere,median,bias,-2.024160060400151
+missed logs,B/anywhere,median,within_1,0.3808984522461306
+missed logs,B/anywhere,median,within_2,0.5636089090222726
+missed logs,B/anywhere,median,within_3,0.704794261985655
+missed logs,B/anywhere,median,rmse_low,9.143758002322262
+missed logs,B/anywhere,median,rmse_high,10.523827117143584
+missed logs,B/anywhere,median,difference,-0.009392726060896806
+missed logs,B/anywhere,median,difference_low,-0.17143813230337876
+missed logs,B/anywhere,median,difference_high,0.15496903507193602
+missed logs,B/anywhere,median,verdict,no detectable difference
+missed logs,B/anywhere,population_mean,n,2649
+missed logs,B/anywhere,population_mean,rmse,9.674458337717004
+missed logs,B/anywhere,population_mean,mae,5.774437122241496
+missed logs,B/anywhere,population_mean,median_error,3.671898355754859
+missed logs,B/anywhere,population_mean,bias,-0.3398978664208452
+missed logs,B/anywhere,population_mean,within_1,0.10985277463193659
+missed logs,B/anywhere,population_mean,within_2,0.23895809739524349
+missed logs,B/anywhere,population_mean,within_3,0.35975839939599846
+missed logs,B/anywhere,population_mean,rmse_low,8.919070728299214
+missed logs,B/anywhere,population_mean,rmse_high,10.437557888796245
+missed logs,B/anywhere,population_mean,difference,-0.17814656588354616
+missed logs,B/anywhere,population_mean,difference_low,-0.5247819073023873
+missed logs,B/anywhere,population_mean,difference_high,0.21337630494296053
+missed logs,B/anywhere,population_mean,verdict,no detectable difference
+missed logs,B/anywhere,model_logged,n,2649
+missed logs,B/anywhere,model_logged,rmse,9.660563625742277
+missed logs,B/anywhere,model_logged,mae,4.480797825066125
+missed logs,B/anywhere,model_logged,median_error,1.6883795169338427
+missed logs,B/anywhere,model_logged,bias,-2.555779859821812
+missed logs,B/anywhere,model_logged,within_1,0.3586258965647414
+missed logs,B/anywhere,model_logged,within_2,0.560966402416006
+missed logs,B/anywhere,model_logged,within_3,0.6942242355605889
+missed logs,B/anywhere,model_logged,rmse_low,8.889763236572723
+missed logs,B/anywhere,model_logged,rmse_high,10.408807400879205
+missed logs,B/anywhere,model_logged,difference,-0.19204127785827296
+missed logs,B/anywhere,model_logged,difference_low,-0.4735231235246621
+missed logs,B/anywhere,model_logged,difference_high,0.08958895832846098
+missed logs,B/anywhere,model_logged,verdict,no detectable difference
+missed logs,B/anywhere,model_missed_possible,n,2649
+missed logs,B/anywhere,model_missed_possible,rmse,9.312145566603308
+missed logs,B/anywhere,model_missed_possible,mae,5.225352088719605
+missed logs,B/anywhere,model_missed_possible,median_error,2.926011530621338
+missed logs,B/anywhere,model_missed_possible,bias,-0.42153981438836435
+missed logs,B/anywhere,model_missed_possible,within_1,0.13023782559456398
+missed logs,B/anywhere,model_missed_possible,within_2,0.2918082295205738
+missed logs,B/anywhere,model_missed_possible,within_3,0.5175537938844847
+missed logs,B/anywhere,model_missed_possible,rmse_low,8.601109880828002
+missed logs,B/anywhere,model_missed_possible,rmse_high,10.001116965417625
+missed logs,B/anywhere,model_missed_possible,difference,-0.5404593369972428
+missed logs,B/anywhere,model_missed_possible,difference_low,-0.7581139707250448
+missed logs,B/anywhere,model_missed_possible,difference_high,-0.3266204004844772
+missed logs,B/anywhere,model_missed_possible,verdict,beats the reference
+missed logs,B/anywhere,model_logged,datasets_won,14
+missed logs,B/anywhere,model_missed_possible,datasets_won,19
+missed logs against median,B/anywhere,model_logged,rmse,9.660563625742277
+missed logs against median,B/anywhere,model_logged,rmse_low,8.889763236572723
+missed logs against median,B/anywhere,model_logged,rmse_high,10.408807400879205
+missed logs against median,B/anywhere,model_logged,difference,-0.18264855179737616
+missed logs against median,B/anywhere,model_logged,difference_low,-0.39041165368172603
+missed logs against median,B/anywhere,model_logged,difference_high,0.03335692821316392
+missed logs against median,B/anywhere,model_logged,verdict,no detectable difference
+missed logs against median,B/anywhere,model_missed_possible,rmse,9.312145566603308
+missed logs against median,B/anywhere,model_missed_possible,rmse_low,8.601109880828002
+missed logs against median,B/anywhere,model_missed_possible,rmse_high,10.001116965417625
+missed logs against median,B/anywhere,model_missed_possible,difference,-0.531066610936346
+missed logs against median,B/anywhere,model_missed_possible,difference_low,-0.7138678001205038
+missed logs against median,B/anywhere,model_missed_possible,difference_high,-0.35208914677826564
+missed logs against median,B/anywhere,model_missed_possible,verdict,beats the reference
+missed logs,C/history_only,mean,n,2626
+missed logs,C/history_only,mean,rmse,8.693814774491583
+missed logs,C/history_only,mean,mae,6.320854094362429
+missed logs,C/history_only,mean,median_error,4.545454545454547
+missed logs,C/history_only,mean,bias,5.351182657466526
+missed logs,C/history_only,mean,within_1,0.12604722010662606
+missed logs,C/history_only,mean,within_2,0.24638233054074637
+missed logs,C/history_only,mean,within_3,0.3629093678598629
+missed logs,C/history_only,mean,rmse_low,8.227530737837881
+missed logs,C/history_only,mean,rmse_high,9.162506455603468
+missed logs,C/history_only,mean,difference,0.0
+missed logs,C/history_only,mean,difference_low,0.0
+missed logs,C/history_only,mean,difference_high,0.0
+missed logs,C/history_only,mean,verdict,reference
+missed logs,C/history_only,median,n,2626
+missed logs,C/history_only,median,rmse,7.284397874847726
+missed logs,C/history_only,median,mae,3.843869002284844
+missed logs,C/history_only,median,median_error,2.0
+missed logs,C/history_only,median,bias,2.128712871287129
+missed logs,C/history_only,median,within_1,0.38156892612338156
+missed logs,C/history_only,median,within_2,0.5521706016755522
+missed logs,C/history_only,median,within_3,0.6957349581111958
+missed logs,C/history_only,median,rmse_low,6.637914365831003
+missed logs,C/history_only,median,rmse_high,7.968540690271864
+missed logs,C/history_only,median,difference,-1.4094168996438574
+missed logs,C/history_only,median,difference_low,-1.8004204925058769
+missed logs,C/history_only,median,difference_high,-1.0036713810841145
+missed logs,C/history_only,median,verdict,beats the reference
+missed logs,C/history_only,population_mean,n,2626
+missed logs,C/history_only,population_mean,rmse,6.062179311325832
+missed logs,C/history_only,population_mean,mae,5.436629492228753
+missed logs,C/history_only,population_mean,median_error,5.659128978224459
+missed logs,C/history_only,population_mean,bias,4.590705801775821
+missed logs,C/history_only,population_mean,within_1,0.04493526275704494
+missed logs,C/history_only,population_mean,within_2,0.123000761614623
+missed logs,C/history_only,population_mean,within_3,0.19497334348819498
+missed logs,C/history_only,population_mean,rmse_low,5.5564212836861
+missed logs,C/history_only,population_mean,rmse_high,6.6407459987596305
+missed logs,C/history_only,population_mean,difference,-2.6316354631657513
+missed logs,C/history_only,population_mean,difference_low,-3.2478176781419394
+missed logs,C/history_only,population_mean,difference_high,-1.9857380473899684
+missed logs,C/history_only,population_mean,verdict,beats the reference
+missed logs,C/history_only,model_logged,n,2626
+missed logs,C/history_only,model_logged,rmse,3.2064542321571516
+missed logs,C/history_only,model_logged,mae,2.1365553417992555
+missed logs,C/history_only,model_logged,median_error,1.5469305633166446
+missed logs,C/history_only,model_logged,bias,-0.015116636012584924
+missed logs,C/history_only,model_logged,within_1,0.3888042650418888
+missed logs,C/history_only,model_logged,within_2,0.6104341203351105
+missed logs,C/history_only,model_logged,within_3,0.7517136329017517
+missed logs,C/history_only,model_logged,rmse_low,2.4054052074604906
+missed logs,C/history_only,model_logged,rmse_high,4.170872917323177
+missed logs,C/history_only,model_logged,difference,-5.487360542334432
+missed logs,C/history_only,model_logged,difference_low,-6.399893673963713
+missed logs,C/history_only,model_logged,difference_high,-4.496874468160921
+missed logs,C/history_only,model_logged,verdict,beats the reference
+missed logs,C/history_only,model_missed_possible,n,2626
+missed logs,C/history_only,model_missed_possible,rmse,5.202005384886038
+missed logs,C/history_only,model_missed_possible,mae,4.60860281122766
+missed logs,C/history_only,model_missed_possible,median_error,4.434459626270451
+missed logs,C/history_only,model_missed_possible,bias,4.018767694715897
+missed logs,C/history_only,model_missed_possible,within_1,0.057882711348057884
+missed logs,C/history_only,model_missed_possible,within_2,0.1450875856816451
+missed logs,C/history_only,model_missed_possible,within_3,0.2536176694592536
+missed logs,C/history_only,model_missed_possible,rmse_low,4.776279165181056
+missed logs,C/history_only,model_missed_possible,rmse_high,5.666620418519374
+missed logs,C/history_only,model_missed_possible,difference,-3.491809389605545
+missed logs,C/history_only,model_missed_possible,difference_low,-3.946619790103183
+missed logs,C/history_only,model_missed_possible,difference_high,-3.0153421769708553
+missed logs,C/history_only,model_missed_possible,verdict,beats the reference
+missed logs,C/history_only,model_logged,datasets_won,20
+missed logs,C/history_only,model_missed_possible,datasets_won,20
+missed logs against median,C/history_only,model_logged,rmse,3.2064542321571516
+missed logs against median,C/history_only,model_logged,rmse_low,2.4054052074604906
+missed logs against median,C/history_only,model_logged,rmse_high,4.170872917323177
+missed logs against median,C/history_only,model_logged,difference,-4.077943642690574
+missed logs against median,C/history_only,model_logged,difference_low,-5.034320802849736
+missed logs against median,C/history_only,model_logged,difference_high,-3.153893663905226
+missed logs against median,C/history_only,model_logged,verdict,beats the reference
+missed logs against median,C/history_only,model_missed_possible,rmse,5.202005384886038
+missed logs against median,C/history_only,model_missed_possible,rmse_low,4.776279165181056
+missed logs against median,C/history_only,model_missed_possible,rmse_high,5.666620418519374
+missed logs against median,C/history_only,model_missed_possible,difference,-2.0823924899616877
+missed logs against median,C/history_only,model_missed_possible,difference_low,-2.731980364980088
+missed logs against median,C/history_only,model_missed_possible,difference_high,-1.4533728071619398
+missed logs against median,C/history_only,model_missed_possible,verdict,beats the reference
+missed logs,C/anywhere,mean,n,2585
+missed logs,C/anywhere,mean,rmse,14.029755920699893
+missed logs,C/anywhere,mean,mae,9.419952691841116
+missed logs,C/anywhere,mean,median_error,5.46153846153846
+missed logs,C/anywhere,mean,bias,-0.3100340200285018
+missed logs,C/anywhere,mean,within_1,0.11295938104448743
+missed logs,C/anywhere,mean,within_2,0.2170212765957447
+missed logs,C/anywhere,mean,within_3,0.3183752417794971
+missed logs,C/anywhere,mean,rmse_low,13.37215648066926
+missed logs,C/anywhere,mean,rmse_high,14.669255349708488
+missed logs,C/anywhere,mean,difference,0.0
+missed logs,C/anywhere,mean,difference_low,0.0
+missed logs,C/anywhere,mean,difference_high,0.0
+missed logs,C/anywhere,mean,verdict,reference
+missed logs,C/anywhere,median,n,2585
+missed logs,C/anywhere,median,rmse,14.696484401779909
+missed logs,C/anywhere,median,mae,8.062282398452611
+missed logs,C/anywhere,median,median_error,3.0
+missed logs,C/anywhere,median,bias,-3.5245647969052225
+missed logs,C/anywhere,median,within_1,0.3377176015473888
+missed logs,C/anywhere,median,within_2,0.47427466150870407
+missed logs,C/anywhere,median,within_3,0.5934235976789168
+missed logs,C/anywhere,median,rmse_low,13.921470077628188
+missed logs,C/anywhere,median,rmse_high,15.444993013901508
+missed logs,C/anywhere,median,difference,0.6667284810800158
+missed logs,C/anywhere,median,difference_low,0.4298360679678196
+missed logs,C/anywhere,median,difference_high,0.9054330662525165
+missed logs,C/anywhere,median,verdict,worse than the reference
+missed logs,C/anywhere,population_mean,n,2585
+missed logs,C/anywhere,population_mean,rmse,13.826350482280448
+missed logs,C/anywhere,population_mean,mae,9.33846641709061
+missed logs,C/anywhere,population_mean,median_error,5.932337434094904
+missed logs,C/anywhere,population_mean,bias,-1.1141541304810973
+missed logs,C/anywhere,population_mean,within_1,0.03829787234042553
+missed logs,C/anywhere,population_mean,within_2,0.10831721470019343
+missed logs,C/anywhere,population_mean,within_3,0.1655705996131528
+missed logs,C/anywhere,population_mean,rmse_low,13.05229870117717
+missed logs,C/anywhere,population_mean,rmse_high,14.61503749330762
+missed logs,C/anywhere,population_mean,difference,-0.2034054384194448
+missed logs,C/anywhere,population_mean,difference_low,-0.6114433588039913
+missed logs,C/anywhere,population_mean,difference_high,0.21846049535675158
+missed logs,C/anywhere,population_mean,verdict,no detectable difference
+missed logs,C/anywhere,model_logged,n,2585
+missed logs,C/anywhere,model_logged,rmse,14.681190557304811
+missed logs,C/anywhere,model_logged,mae,7.400211132066703
+missed logs,C/anywhere,model_logged,median_error,1.9446133620320083
+missed logs,C/anywhere,model_logged,bias,-5.625467000279362
+missed logs,C/anywhere,model_logged,within_1,0.3257253384912959
+missed logs,C/anywhere,model_logged,within_2,0.5063829787234042
+missed logs,C/anywhere,model_logged,within_3,0.6263056092843327
+missed logs,C/anywhere,model_logged,rmse_low,13.794913518963945
+missed logs,C/anywhere,model_logged,rmse_high,15.557889090672194
+missed logs,C/anywhere,model_logged,difference,0.6514346366049182
+missed logs,C/anywhere,model_logged,difference_low,0.19130895227757527
+missed logs,C/anywhere,model_logged,difference_high,1.0899867793120142
+missed logs,C/anywhere,model_logged,verdict,worse than the reference
+missed logs,C/anywhere,model_missed_possible,n,2585
+missed logs,C/anywhere,model_missed_possible,rmse,13.581989824946286
+missed logs,C/anywhere,model_missed_possible,mae,8.698525938177346
+missed logs,C/anywhere,model_missed_possible,median_error,4.875288868002983
+missed logs,C/anywhere,model_missed_possible,bias,-1.6526055311400705
+missed logs,C/anywhere,model_missed_possible,within_1,0.04680851063829787
+missed logs,C/anywhere,model_missed_possible,within_2,0.11992263056092843
+missed logs,C/anywhere,model_missed_possible,within_3,0.21972920696324952
+missed logs,C/anywhere,model_missed_possible,rmse_low,12.827148643408524
+missed logs,C/anywhere,model_missed_possible,rmse_high,14.331463409209405
+missed logs,C/anywhere,model_missed_possible,difference,-0.4477660957536074
+missed logs,C/anywhere,model_missed_possible,difference_low,-0.7839019269503228
+missed logs,C/anywhere,model_missed_possible,difference_high,-0.12680664631437322
+missed logs,C/anywhere,model_missed_possible,verdict,beats the reference
+missed logs,C/anywhere,model_logged,datasets_won,5
+missed logs,C/anywhere,model_missed_possible,datasets_won,14
+missed logs against median,C/anywhere,model_logged,rmse,14.681190557304811
+missed logs against median,C/anywhere,model_logged,rmse_low,13.794913518963945
+missed logs against median,C/anywhere,model_logged,rmse_high,15.557889090672194
+missed logs against median,C/anywhere,model_logged,difference,-0.015293844475097629
+missed logs against median,C/anywhere,model_logged,difference_low,-0.3778687306941297
+missed logs against median,C/anywhere,model_logged,difference_high,0.33317239871323195
+missed logs against median,C/anywhere,model_logged,verdict,no detectable difference
+missed logs against median,C/anywhere,model_missed_possible,rmse,13.581989824946286
+missed logs against median,C/anywhere,model_missed_possible,rmse_low,12.827148643408524
+missed logs against median,C/anywhere,model_missed_possible,rmse_high,14.331463409209405
+missed logs against median,C/anywhere,model_missed_possible,difference,-1.1144945768336232
+missed logs against median,C/anywhere,model_missed_possible,difference_low,-1.4052030273153382
+missed logs against median,C/anywhere,model_missed_possible,difference_high,-0.826873431641314
+missed logs against median,C/anywhere,model_missed_possible,verdict,beats the reference
+history has missed log,B/no,model_logged,n,1408
+history has missed log,B/no,model_logged,rmse_mean,3.37129497086572
+history has missed log,B/no,model_logged,rmse_median,3.3444800604877285
+history has missed log,B/no,model_logged,rmse,3.370042999115743
+history has missed log,B/no,model_logged,rmse_low,2.496623466377183
+history has missed log,B/no,model_logged,rmse_high,4.354084644077147
+history has missed log,B/no,model_logged,difference,-0.0012519717499772653
+history has missed log,B/no,model_logged,difference_low,-0.3494097383717262
+history has missed log,B/no,model_logged,difference_high,0.32981306273019245
+history has missed log,B/no,model_logged,verdict,no detectable difference
+history has missed log,B/yes,model_logged,n,1258
+history has missed log,B/yes,model_logged,rmse_mean,7.299206322882343
+history has missed log,B/yes,model_logged,rmse_median,5.040535212705556
+history has missed log,B/yes,model_logged,rmse,2.960745974308054
+history has missed log,B/yes,model_logged,rmse_low,2.21956177167452
+history has missed log,B/yes,model_logged,rmse_high,3.9042395895445057
+history has missed log,B/yes,model_logged,difference,-4.338460348574289
+history has missed log,B/yes,model_logged,difference_low,-5.259478035790083
+history has missed log,B/yes,model_logged,difference_high,-3.3161493985085224
+history has missed log,B/yes,model_logged,verdict,beats the reference
+history has missed log,C/no,model_logged,n,847
+history has missed log,C/no,model_logged,rmse_mean,3.3725730732789345
+history has missed log,C/no,model_logged,rmse_median,3.3361017626091773
+history has missed log,C/no,model_logged,rmse,3.2590094209120237
+history has missed log,C/no,model_logged,rmse_low,2.441217489914278
+history has missed log,C/no,model_logged,rmse_high,4.140690453191938
+history has missed log,C/no,model_logged,difference,-0.1135636523669108
+history has missed log,C/no,model_logged,difference_low,-0.48770501177391323
+history has missed log,C/no,model_logged,difference_high,0.2699252159521263
+history has missed log,C/no,model_logged,verdict,no detectable difference
+history has missed log,C/yes,model_logged,n,1779
+history has missed log,C/yes,model_logged,rmse_mean,10.303037247849408
+history has missed log,C/yes,model_logged,rmse_median,8.545590791667928
+history has missed log,C/yes,model_logged,rmse,3.1811270837505994
+history has missed log,C/yes,model_logged,rmse_low,2.3348494613615887
+history has missed log,C/yes,model_logged,rmse_high,4.195145521091072
+history has missed log,C/yes,model_logged,difference,-7.121910164098809
+history has missed log,C/yes,model_logged,difference_low,-8.244799113745225
+history has missed log,C/yes,model_logged,difference_high,-5.934660048070063
+history has missed log,C/yes,model_logged,verdict,beats the reference
+target has missed log,B/no,all,n,2431
+target has missed log,B/no,all,rmse_mean,5.479181470378048
+target has missed log,B/no,all,rmse_model_logged,3.207795377542424
+target has missed log,B/no,all,rmse_model_missed_possible,3.871274447641772
+target has missed log,B/yes,all,n,218
+target has missed log,B/yes,all,rmse_mean,29.065448357205142
+target has missed log,B/yes,all,rmse_model_logged,31.926449270178146
+target has missed log,B/yes,all,rmse_model_missed_possible,29.775767659565435
+target has missed log,C/no,all,n,2154
+target has missed log,C/no,all,rmse_mean,8.194182314708476
+target has missed log,C/no,all,rmse_model_logged,3.1852785996655695
+target has missed log,C/no,all,rmse_model_missed_possible,5.1088285724554305
+target has missed log,C/yes,all,n,431
+target has missed log,C/yes,all,rmse_mean,29.06854459014509
+target has missed log,C/yes,all,rmse_model_logged,35.24226996408366
+target has missed log,C/yes,all,rmse_model_missed_possible,31.240271928743248
+design unseen,5 folds,mean,n,134
+design unseen,5 folds,mean,rmse,3.1737371943532398
+design unseen,5 folds,mean,mae,2.2358860710563198
+design unseen,5 folds,mean,median_error,1.720779220779221
+design unseen,5 folds,mean,bias,0.026394931523190064
+design unseen,5 folds,mean,within_1,0.3358208955223881
+design unseen,5 folds,mean,within_2,0.5895522388059702
+design unseen,5 folds,mean,within_3,0.7238805970149254
+design unseen,5 folds,mean,rmse_low,2.4676113070377776
+design unseen,5 folds,mean,rmse_high,3.9659953868930864
+design unseen,5 folds,mean,difference,0.0
+design unseen,5 folds,mean,difference_low,0.0
+design unseen,5 folds,mean,difference_high,0.0
+design unseen,5 folds,mean,verdict,reference
+design unseen,5 folds,median,n,134
+design unseen,5 folds,median,rmse,3.1540071645495438
+design unseen,5 folds,median,mae,2.208955223880597
+design unseen,5 folds,median,median_error,2.0
+design unseen,5 folds,median,bias,-0.12686567164179105
+design unseen,5 folds,median,within_1,0.417910447761194
+design unseen,5 folds,median,within_2,0.6492537313432836
+design unseen,5 folds,median,within_3,0.7985074626865671
+design unseen,5 folds,median,rmse_low,2.4407054117378895
+design unseen,5 folds,median,rmse_high,3.983179418786615
+design unseen,5 folds,median,difference,-0.01973002980369598
+design unseen,5 folds,median,difference_low,-0.17568565655362722
+design unseen,5 folds,median,difference_high,0.12052634319206813
+design unseen,5 folds,median,verdict,no detectable difference
+design unseen,5 folds,model_logged,n,134
+design unseen,5 folds,model_logged,rmse,3.185125738099126
+design unseen,5 folds,model_logged,mae,2.1352007351499243
+design unseen,5 folds,model_logged,median_error,1.519884746401548
+design unseen,5 folds,model_logged,bias,0.02272414606181883
+design unseen,5 folds,model_logged,within_1,0.3880597014925373
+design unseen,5 folds,model_logged,within_2,0.6194029850746269
+design unseen,5 folds,model_logged,within_3,0.746268656716418
+design unseen,5 folds,model_logged,rmse_low,2.3883895328828024
+design unseen,5 folds,model_logged,rmse_high,4.146181918103473
+design unseen,5 folds,model_logged,difference,0.01138854374588627
+design unseen,5 folds,model_logged,difference_low,-0.28812881344217545
+design unseen,5 folds,model_logged,difference_high,0.2941383291044149
+design unseen,5 folds,model_logged,verdict,no detectable difference
+design unseen,5 folds,model_missed_possible,n,134
+design unseen,5 folds,model_missed_possible,rmse,3.184661656872366
+design unseen,5 folds,model_missed_possible,mae,2.1370223516551228
+design unseen,5 folds,model_missed_possible,median_error,1.5073859055759335
+design unseen,5 folds,model_missed_possible,bias,0.035219802118938846
+design unseen,5 folds,model_missed_possible,within_1,0.3880597014925373
+design unseen,5 folds,model_missed_possible,within_2,0.6194029850746269
+design unseen,5 folds,model_missed_possible,within_3,0.746268656716418
+design unseen,5 folds,model_missed_possible,rmse_low,2.3901087388401083
+design unseen,5 folds,model_missed_possible,rmse_high,4.143690441636017
+design unseen,5 folds,model_missed_possible,difference,0.010924462519126266
+design unseen,5 folds,model_missed_possible,difference_low,-0.2870868545931734
+design unseen,5 folds,model_missed_possible,difference_high,0.2918628532232364
+design unseen,5 folds,model_missed_possible,verdict,no detectable difference
+design unseen,5 folds,model_logged,mean_abs_change_from_main,0.06575313150121394
+design unseen,5 folds,model_logged,max_abs_change_from_main,0.26380780388071656
+design window_authors_fit,10 + 1,mean,n,94
+design window_authors_fit,10 + 1,mean,rmse,3.1114920823816035
+design window_authors_fit,10 + 1,mean,mae,2.158510638297872
+design window_authors_fit,10 + 1,mean,median_error,1.5
+design window_authors_fit,10 + 1,mean,bias,0.30531914893617035
+design window_authors_fit,10 + 1,mean,within_1,0.30851063829787234
+design window_authors_fit,10 + 1,mean,within_2,0.6170212765957447
+design window_authors_fit,10 + 1,mean,within_3,0.7553191489361702
+design window_authors_fit,10 + 1,mean,rmse_low,2.2865413346966945
+design window_authors_fit,10 + 1,mean,rmse_high,4.114435208234429
+design window_authors_fit,10 + 1,mean,difference,0.0
+design window_authors_fit,10 + 1,mean,difference_low,0.0
+design window_authors_fit,10 + 1,mean,difference_high,0.0
+design window_authors_fit,10 + 1,mean,verdict,reference
+design window_authors_fit,10 + 1,median,n,94
+design window_authors_fit,10 + 1,median,rmse,3.0800490463074732
+design window_authors_fit,10 + 1,median,mae,2.0797872340425534
+design window_authors_fit,10 + 1,median,median_error,1.5
+design window_authors_fit,10 + 1,median,bias,0.11170212765957446
+design window_authors_fit,10 + 1,median,within_1,0.43617021276595747
+design window_authors_fit,10 + 1,median,within_2,0.6595744680851063
+design window_authors_fit,10 + 1,median,within_3,0.7978723404255319
+design window_authors_fit,10 + 1,median,rmse_low,2.2199230787652184
+design window_authors_fit,10 + 1,median,rmse_high,4.147232157953326
+design window_authors_fit,10 + 1,median,difference,-0.03144303607413024
+design window_authors_fit,10 + 1,median,difference_low,-0.23197511157494813
+design window_authors_fit,10 + 1,median,difference_high,0.1199186678607248
+design window_authors_fit,10 + 1,median,verdict,no detectable difference
+design window_authors_fit,10 + 1,model_logged,n,94
+design window_authors_fit,10 + 1,model_logged,rmse,3.108735448668572
+design window_authors_fit,10 + 1,model_logged,mae,2.1138313511946407
+design window_authors_fit,10 + 1,model_logged,median_error,1.407053675511845
+design window_authors_fit,10 + 1,model_logged,bias,0.25364073594305087
+design window_authors_fit,10 + 1,model_logged,within_1,0.3829787234042553
+design window_authors_fit,10 + 1,model_logged,within_2,0.6170212765957447
+design window_authors_fit,10 + 1,model_logged,within_3,0.7553191489361702
+design window_authors_fit,10 + 1,model_logged,rmse_low,2.245540534225323
+design window_authors_fit,10 + 1,model_logged,rmse_high,4.165478747627165
+design window_authors_fit,10 + 1,model_logged,difference,-0.0027566337130315866
+design window_authors_fit,10 + 1,model_logged,difference_low,-0.13753394088875878
+design window_authors_fit,10 + 1,model_logged,difference_high,0.11367628264806881
+design window_authors_fit,10 + 1,model_logged,verdict,no detectable difference
+design window_authors_fit,10 + 1,model_missed_possible,n,94
+design window_authors_fit,10 + 1,model_missed_possible,rmse,3.5303446493556425
+design window_authors_fit,10 + 1,model_missed_possible,mae,2.639587497238837
+design window_authors_fit,10 + 1,model_missed_possible,median_error,2.0473327748125207
+design window_authors_fit,10 + 1,model_missed_possible,bias,1.6997094560957606
+design window_authors_fit,10 + 1,model_missed_possible,within_1,0.2553191489361702
+design window_authors_fit,10 + 1,model_missed_possible,within_2,0.48936170212765956
+design window_authors_fit,10 + 1,model_missed_possible,within_3,0.6595744680851063
+design window_authors_fit,10 + 1,model_missed_possible,rmse_low,2.8060141270188232
+design window_authors_fit,10 + 1,model_missed_possible,rmse_high,4.390627459023123
+design window_authors_fit,10 + 1,model_missed_possible,difference,0.41885256697403905
+design window_authors_fit,10 + 1,model_missed_possible,difference_low,0.17844746274740048
+design window_authors_fit,10 + 1,model_missed_possible,difference_high,0.6864645481524416
+design window_authors_fit,10 + 1,model_missed_possible,verdict,worse than the reference
+design window_our_fit,10 + 1,mean,n,94
+design window_our_fit,10 + 1,mean,rmse,3.1114920823816035
+design window_our_fit,10 + 1,mean,mae,2.158510638297872
+design window_our_fit,10 + 1,mean,median_error,1.5
+design window_our_fit,10 + 1,mean,bias,0.30531914893617035
+design window_our_fit,10 + 1,mean,within_1,0.30851063829787234
+design window_our_fit,10 + 1,mean,within_2,0.6170212765957447
+design window_our_fit,10 + 1,mean,within_3,0.7553191489361702
+design window_our_fit,10 + 1,mean,rmse_low,2.2865413346966945
+design window_our_fit,10 + 1,mean,rmse_high,4.114435208234429
+design window_our_fit,10 + 1,mean,difference,0.0
+design window_our_fit,10 + 1,mean,difference_low,0.0
+design window_our_fit,10 + 1,mean,difference_high,0.0
+design window_our_fit,10 + 1,mean,verdict,reference
+design window_our_fit,10 + 1,median,n,94
+design window_our_fit,10 + 1,median,rmse,3.0800490463074732
+design window_our_fit,10 + 1,median,mae,2.0797872340425534
+design window_our_fit,10 + 1,median,median_error,1.5
+design window_our_fit,10 + 1,median,bias,0.11170212765957446
+design window_our_fit,10 + 1,median,within_1,0.43617021276595747
+design window_our_fit,10 + 1,median,within_2,0.6595744680851063
+design window_our_fit,10 + 1,median,within_3,0.7978723404255319
+design window_our_fit,10 + 1,median,rmse_low,2.2199230787652184
+design window_our_fit,10 + 1,median,rmse_high,4.147232157953326
+design window_our_fit,10 + 1,median,difference,-0.03144303607413024
+design window_our_fit,10 + 1,median,difference_low,-0.23197511157494813
+design window_our_fit,10 + 1,median,difference_high,0.1199186678607248
+design window_our_fit,10 + 1,median,verdict,no detectable difference
+design window_our_fit,10 + 1,model_logged,n,94
+design window_our_fit,10 + 1,model_logged,rmse,3.2010357126805498
+design window_our_fit,10 + 1,model_logged,mae,2.060752349217225
+design window_our_fit,10 + 1,model_logged,median_error,1.4895793286197936
+design window_our_fit,10 + 1,model_logged,bias,0.3056644524293707
+design window_our_fit,10 + 1,model_logged,within_1,0.43617021276595747
+design window_our_fit,10 + 1,model_logged,within_2,0.6276595744680851
+design window_our_fit,10 + 1,model_logged,within_3,0.7659574468085106
+design window_our_fit,10 + 1,model_logged,rmse_low,2.1802354733118063
+design window_our_fit,10 + 1,model_logged,rmse_high,4.438090874393022
+design window_our_fit,10 + 1,model_logged,difference,0.0895436302989463
+design window_our_fit,10 + 1,model_logged,difference_low,-0.26667439752558453
+design window_our_fit,10 + 1,model_logged,difference_high,0.3984305378862178
+design window_our_fit,10 + 1,model_logged,verdict,no detectable difference
+design window_our_fit,10 + 1,model_missed_possible,n,94
+design window_our_fit,10 + 1,model_missed_possible,rmse,3.201832255857564
+design window_our_fit,10 + 1,model_missed_possible,mae,2.063245842466876
+design window_our_fit,10 + 1,model_missed_possible,median_error,1.5005706449492529
+design window_our_fit,10 + 1,model_missed_possible,bias,0.316816684175122
+design window_our_fit,10 + 1,model_missed_possible,within_1,0.43617021276595747
+design window_our_fit,10 + 1,model_missed_possible,within_2,0.6276595744680851
+design window_our_fit,10 + 1,model_missed_possible,within_3,0.7553191489361702
+design window_our_fit,10 + 1,model_missed_possible,rmse_low,2.181734692705857
+design window_our_fit,10 + 1,model_missed_possible,rmse_high,4.436421066775634
+design window_our_fit,10 + 1,model_missed_possible,difference,0.09034017347596057
+design window_our_fit,10 + 1,model_missed_possible,difference_low,-0.2630836784721141
+design window_our_fit,10 + 1,model_missed_possible,difference_high,0.39691463561317647
+design window_our_fit,10 + 1,model_missed_possible,verdict,no detectable difference
+design shortened,1,model_logged,n,94
+design shortened,1,model_logged,rmse_mean,4.58257569495584
+design shortened,1,model_logged,rmse_median,4.58257569495584
+design shortened,1,model_logged,rmse,3.9273604267926285
+design shortened,1,model_logged,rmse_low,2.583443712982592
+design shortened,1,model_logged,rmse_high,5.512758686382746
+design shortened,1,model_logged,difference,-0.6552152681632113
+design shortened,1,model_logged,difference_low,-1.8241688756052206
+design shortened,1,model_logged,difference_high,0.30044377038260106
+design shortened,1,model_logged,verdict,no detectable difference
+design shortened,2,model_logged,n,94
+design shortened,2,model_logged,rmse_mean,4.026177639272604
+design shortened,2,model_logged,rmse_median,4.026177639272604
+design shortened,2,model_logged,rmse,3.725809811986084
+design shortened,2,model_logged,rmse_low,2.4739764702077487
+design shortened,2,model_logged,rmse_high,5.213577190670973
+design shortened,2,model_logged,difference,-0.30036782728652023
+design shortened,2,model_logged,difference_low,-1.362465452339568
+design shortened,2,model_logged,difference_high,0.6089204042666295
+design shortened,2,model_logged,verdict,no detectable difference
+design shortened,3,model_logged,n,94
+design shortened,3,model_logged,rmse_mean,3.6648931881268036
+design shortened,3,model_logged,rmse_median,3.6987634506453353
+design shortened,3,model_logged,rmse,3.6024485037480116
+design shortened,3,model_logged,rmse_low,2.3579478049068596
+design shortened,3,model_logged,rmse_high,5.0727538490165545
+design shortened,3,model_logged,difference,-0.062444684378792026
+design shortened,3,model_logged,difference_low,-0.9061343585562053
+design shortened,3,model_logged,difference_high,0.6053113544130339
+design shortened,3,model_logged,verdict,no detectable difference
+design shortened,5,model_logged,n,94
+design shortened,5,model_logged,rmse_mean,3.414175705010046
+design shortened,5,model_logged,rmse_median,3.4192819950542437
+design shortened,5,model_logged,rmse,3.4493020224797033
+design shortened,5,model_logged,rmse_low,2.2816159393801834
+design shortened,5,model_logged,rmse_high,4.826095766999676
+design shortened,5,model_logged,difference,0.03512631746965722
+design shortened,5,model_logged,difference_low,-0.5585802647117466
+design shortened,5,model_logged,difference_high,0.5322259359421394
+design shortened,5,model_logged,verdict,no detectable difference
+design shortened,10,model_logged,n,94
+design shortened,10,model_logged,rmse_mean,3.1114920823816035
+design shortened,10,model_logged,rmse_median,3.0800490463074732
+design shortened,10,model_logged,rmse,3.2135915952290577
+design shortened,10,model_logged,rmse_low,2.1805671059492764
+design shortened,10,model_logged,rmse_high,4.462572330559077
+design shortened,10,model_logged,difference,0.10209951284745422
+design shortened,10,model_logged,difference_low,-0.27351346520618725
+design shortened,10,model_logged,difference_high,0.42567306494951024
+design shortened,10,model_logged,verdict,no detectable difference
+intervals,A/history_only,model_logged,inside_50,0.8805970149253731
+intervals,A/history_only,model_logged,width_50,7.529850746268656
+intervals,A/history_only,model_logged,inside_80,0.9776119402985075
+intervals,A/history_only,model_logged,width_80,14.298507462686567
+intervals,A/history_only,model_logged,inside_95,0.9925373134328358
+intervals,A/history_only,model_logged,width_95,21.84328358208955
+intervals,A/history_only,model_missed_possible,inside_50,0.8805970149253731
+intervals,A/history_only,model_missed_possible,width_50,7.529850746268656
+intervals,A/history_only,model_missed_possible,inside_80,0.9776119402985075
+intervals,A/history_only,model_missed_possible,width_80,14.32089552238806
+intervals,A/history_only,model_missed_possible,inside_95,0.9925373134328358
+intervals,A/history_only,model_missed_possible,width_95,21.932835820895523
+intervals,B/history_only,model_logged,inside_50,0.877344336084021
+intervals,B/history_only,model_logged,width_50,7.534508627156789
+intervals,B/history_only,model_logged,inside_80,0.9801200300075019
+intervals,B/history_only,model_logged,width_80,14.311702925731433
+intervals,B/history_only,model_logged,inside_95,0.9924981245311327
+intervals,B/history_only,model_logged,width_95,21.895723930982747
+intervals,B/history_only,model_missed_possible,inside_50,0.886721680420105
+intervals,B/history_only,model_missed_possible,width_50,8.372468117029257
+intervals,B/history_only,model_missed_possible,inside_80,0.9909977494373593
+intervals,B/history_only,model_missed_possible,width_80,18.229182295573892
+intervals,B/history_only,model_missed_possible,inside_95,1.0
+intervals,B/history_only,model_missed_possible,width_95,42.845461365341336
+intervals,B/anywhere,model_logged,inside_50,0.8086070215175538
+intervals,B/anywhere,model_logged,width_50,7.55530388825972
+intervals,B/anywhere,model_logged,inside_80,0.8999622499056248
+intervals,B/anywhere,model_logged,width_80,14.318988297470744
+intervals,B/anywhere,model_logged,inside_95,0.9101547753869385
+intervals,B/anywhere,model_logged,width_95,21.908267270668176
+intervals,B/anywhere,model_missed_possible,inside_50,0.8154020385050963
+intervals,B/anywhere,model_missed_possible,width_50,8.361268403171009
+intervals,B/anywhere,model_missed_possible,inside_80,0.9097772744431861
+intervals,B/anywhere,model_missed_possible,width_80,18.195545488863722
+intervals,B/anywhere,model_missed_possible,inside_95,0.9792374480936202
+intervals,B/anywhere,model_missed_possible,width_95,42.785956964892414
+intervals,C/history_only,model_logged,inside_50,0.8838537699923839
+intervals,C/history_only,model_logged,width_50,7.557501904036558
+intervals,C/history_only,model_logged,inside_80,0.9782939832444782
+intervals,C/history_only,model_logged,width_80,14.33891850723534
+intervals,C/history_only,model_logged,inside_95,0.9927646610814927
+intervals,C/history_only,model_logged,width_95,21.924980959634425
+intervals,C/history_only,model_missed_possible,inside_50,0.9070830159939071
+intervals,C/history_only,model_missed_possible,width_50,9.46991622239147
+intervals,C/history_only,model_missed_possible,inside_80,0.9980959634424981
+intervals,C/history_only,model_missed_possible,width_80,29.033130236100533
+intervals,C/history_only,model_missed_possible,inside_95,1.0
+intervals,C/history_only,model_missed_possible,width_95,49.11843107387662
+intervals,C/anywhere,model_logged,inside_50,0.7365570599613153
+intervals,C/anywhere,model_logged,width_50,7.556286266924565
+intervals,C/anywhere,model_logged,inside_80,0.816247582205029
+intervals,C/anywhere,model_logged,width_80,14.341586073500967
+intervals,C/anywhere,model_logged,inside_95,0.8274661508704062
+intervals,C/anywhere,model_logged,width_95,21.92301740812379
+intervals,C/anywhere,model_missed_possible,inside_50,0.7543520309477756
+intervals,C/anywhere,model_missed_possible,width_50,9.435203094777563
+intervals,C/anywhere,model_missed_possible,inside_80,0.8564796905222437
+intervals,C/anywhere,model_missed_possible,width_80,28.719535783365572
+intervals,C/anywhere,model_missed_possible,inside_95,0.9663442940038685
+intervals,C/anywhere,model_missed_possible,width_95,48.96982591876209
+day by day,A/history_only,day 0,n_women,134.0
+day by day,A/history_only,day 0,rmse_model_logged,3.1775738878633444
+day by day,A/history_only,day 0,rmse_model_missed_possible,3.17752384658918
+day by day,A/history_only,day 0,rmse_mean_static,3.1737371943532398
+day by day,A/history_only,day 0,rmse_median_static,3.1540071645495438
+day by day,A/history_only,day 0,rmse_mean_updated,3.1737371943532398
+day by day,A/history_only,day 0,rmse_median_updated,3.1540071645495438
+day by day,A/history_only,day 14,n_women,134.0
+day by day,A/history_only,day 14,rmse_model_logged,3.1796695658351815
+day by day,A/history_only,day 14,rmse_model_missed_possible,3.179733739750187
+day by day,A/history_only,day 14,rmse_mean_static,3.1737371943532398
+day by day,A/history_only,day 14,rmse_median_static,3.1540071645495438
+day by day,A/history_only,day 14,rmse_mean_updated,3.1737371943532398
+day by day,A/history_only,day 14,rmse_median_updated,3.1540071645495438
+day by day,A/history_only,day 21,n_women,134.0
+day by day,A/history_only,day 21,rmse_model_logged,3.361152627861206
+day by day,A/history_only,day 21,rmse_model_missed_possible,3.3639426695637082
+day by day,A/history_only,day 21,rmse_mean_static,3.1737371943532398
+day by day,A/history_only,day 21,rmse_median_static,3.1540071645495438
+day by day,A/history_only,day 21,rmse_mean_updated,3.1737371943532398
+day by day,A/history_only,day 21,rmse_median_updated,3.1540071645495438
+day by day,A/history_only,day 28,n_women,65.0
+day by day,A/history_only,day 28,rmse_model_logged,4.004363623340837
+day by day,A/history_only,day 28,rmse_model_missed_possible,4.011946630752802
+day by day,A/history_only,day 28,rmse_mean_static,3.6737311579240353
+day by day,A/history_only,day 28,rmse_median_static,3.7774635364528364
+day by day,A/history_only,day 28,rmse_mean_updated,3.3137061486297523
+day by day,A/history_only,day 28,rmse_median_updated,3.4356725911888275
+day by day,A/history_only,day 30,n_women,35.0
+day by day,A/history_only,day 30,rmse_model_logged,4.136422574898471
+day by day,A/history_only,day 30,rmse_model_missed_possible,4.1422033999260535
+day by day,A/history_only,day 30,rmse_mean_static,4.58992347543941
+day by day,A/history_only,day 30,rmse_median_static,4.6965032585044435
+day by day,A/history_only,day 30,rmse_mean_updated,3.8510482244375353
+day by day,A/history_only,day 30,rmse_median_updated,4.008027658872343
+day by day,A/history_only,day 35,n_women,9.0
+day by day,A/history_only,day 35,rmse_model_logged,5.066070695253485
+day by day,A/history_only,day 35,rmse_model_missed_possible,5.066349448811199
+day by day,A/history_only,day 35,rmse_mean_static,7.764769274267275
+day by day,A/history_only,day 35,rmse_median_static,7.945998294040145
+day by day,A/history_only,day 35,rmse_mean_updated,6.172429739485813
+day by day,A/history_only,day 35,rmse_median_updated,6.229410530343586
+day by day,A/history_only,day 40,n_women,2.0
+day by day,A/history_only,day 40,rmse_model_logged,7.190039385997012
+day by day,A/history_only,day 40,rmse_model_missed_possible,7.160447969291117
+day by day,A/history_only,day 40,rmse_mean_static,12.59176071947561
+day by day,A/history_only,day 40,rmse_median_static,12.693502274786104
+day by day,A/history_only,day 40,rmse_mean_updated,9.219544457292887
+day by day,A/history_only,day 40,rmse_median_updated,9.219544457292887
+day by day,B/anywhere,day 0,n_women,2649.0
+day by day,B/anywhere,day 0,rmse_model_logged,9.660563625742277
+day by day,B/anywhere,day 0,rmse_model_missed_possible,9.312145566603308
+day by day,B/anywhere,day 0,rmse_mean_static,9.85260490360055
+day by day,B/anywhere,day 0,rmse_median_static,9.843212177539653
+day by day,B/anywhere,day 0,rmse_mean_updated,9.85260490360055
+day by day,B/anywhere,day 0,rmse_median_updated,9.843212177539653
+day by day,B/anywhere,day 14,n_women,2649.0
+day by day,B/anywhere,day 14,rmse_model_logged,9.652642602747887
+day by day,B/anywhere,day 14,rmse_model_missed_possible,9.312303128533545
+day by day,B/anywhere,day 14,rmse_mean_static,9.85260490360055
+day by day,B/anywhere,day 14,rmse_median_static,9.843212177539653
+day by day,B/anywhere,day 14,rmse_mean_updated,9.85260490360055
+day by day,B/anywhere,day 14,rmse_median_updated,9.843212177539653
+day by day,B/anywhere,day 21,n_women,2649.0
+day by day,B/anywhere,day 21,rmse_model_logged,9.502283866055306
+day by day,B/anywhere,day 21,rmse_model_missed_possible,9.363954120228419
+day by day,B/anywhere,day 21,rmse_mean_static,9.85260490360055
+day by day,B/anywhere,day 21,rmse_median_static,9.843212177539653
+day by day,B/anywhere,day 21,rmse_mean_updated,9.85260490360055
+day by day,B/anywhere,day 21,rmse_median_updated,9.843212177539653
+day by day,B/anywhere,day 28,n_women,1400.0
+day by day,B/anywhere,day 28,rmse_model_logged,11.709260705653243
+day by day,B/anywhere,day 28,rmse_model_missed_possible,11.38942385187664
+day by day,B/anywhere,day 28,rmse_mean_static,12.569078467658445
+day by day,B/anywhere,day 28,rmse_median_static,13.11720516834937
+day by day,B/anywhere,day 28,rmse_mean_updated,12.407088149730267
+day by day,B/anywhere,day 28,rmse_median_updated,12.795430266868157
+day by day,B/anywhere,day 30,n_women,856.0
+day by day,B/anywhere,day 30,rmse_model_logged,14.045760486299294
+day by day,B/anywhere,day 30,rmse_model_missed_possible,12.860394833616256
+day by day,B/anywhere,day 30,rmse_mean_static,15.484555186144481
+day by day,B/anywhere,day 30,rmse_median_static,16.492103746378397
+day by day,B/anywhere,day 30,rmse_mean_updated,14.968415388669921
+day by day,B/anywhere,day 30,rmse_median_updated,15.53308009065825
+day by day,B/anywhere,day 35,n_women,383.0
+day by day,B/anywhere,day 35,rmse_model_logged,17.903099204047216
+day by day,B/anywhere,day 35,rmse_model_missed_possible,13.677712984924815
+day by day,B/anywhere,day 35,rmse_mean_static,22.433455656544133
+day by day,B/anywhere,day 35,rmse_median_static,24.18534286297132
+day by day,B/anywhere,day 35,rmse_mean_updated,19.39767234329622
+day by day,B/anywhere,day 35,rmse_median_updated,19.7237779125502
+day by day,B/anywhere,day 40,n_women,256.0
+day by day,B/anywhere,day 40,rmse_model_logged,18.09855387655253
+day by day,B/anywhere,day 40,rmse_model_missed_possible,10.333887401532037
+day by day,B/anywhere,day 40,rmse_mean_static,27.138975756091053
+day by day,B/anywhere,day 40,rmse_median_static,29.322776050580547
+day by day,B/anywhere,day 40,rmse_mean_updated,19.61330679466644
+day by day,B/anywhere,day 40,rmse_median_updated,19.79124451304162
+day by day,C/anywhere,day 0,n_women,2585.0
+day by day,C/anywhere,day 0,rmse_model_logged,14.681190557304813
+day by day,C/anywhere,day 0,rmse_model_missed_possible,13.581989824946284
+day by day,C/anywhere,day 0,rmse_mean_static,14.029755920699893
+day by day,C/anywhere,day 0,rmse_median_static,14.696484401779909
+day by day,C/anywhere,day 0,rmse_mean_updated,14.029755920699893
+day by day,C/anywhere,day 0,rmse_median_updated,14.696484401779909
+day by day,C/anywhere,day 14,n_women,2585.0
+day by day,C/anywhere,day 14,rmse_model_logged,14.66812749624767
+day by day,C/anywhere,day 14,rmse_model_missed_possible,13.57825524831492
+day by day,C/anywhere,day 14,rmse_mean_static,14.029755920699893
+day by day,C/anywhere,day 14,rmse_median_static,14.696484401779909
+day by day,C/anywhere,day 14,rmse_mean_updated,14.029755920699893
+day by day,C/anywhere,day 14,rmse_median_updated,14.696484401779909
+day by day,C/anywhere,day 21,n_women,2585.0
+day by day,C/anywhere,day 21,rmse_model_logged,14.38648321950545
+day by day,C/anywhere,day 21,rmse_model_missed_possible,13.5216111348571
+day by day,C/anywhere,day 21,rmse_mean_static,14.029755920699893
+day by day,C/anywhere,day 21,rmse_median_static,14.696484401779909
+day by day,C/anywhere,day 21,rmse_mean_updated,14.029755920699893
+day by day,C/anywhere,day 21,rmse_median_updated,14.696484401779909
+day by day,C/anywhere,day 28,n_women,1477.0
+day by day,C/anywhere,day 28,rmse_model_logged,17.281412137807465
+day by day,C/anywhere,day 28,rmse_model_missed_possible,15.554113531583942
+day by day,C/anywhere,day 28,rmse_mean_static,17.076100146803558
+day by day,C/anywhere,day 28,rmse_median_static,18.702197018647464
+day by day,C/anywhere,day 28,rmse_mean_updated,16.954771766450772
+day by day,C/anywhere,day 28,rmse_median_updated,18.33504382574742
+day by day,C/anywhere,day 30,n_women,990.0
+day by day,C/anywhere,day 30,rmse_model_logged,20.111841712061334
+day by day,C/anywhere,day 30,rmse_model_missed_possible,16.795929169268256
+day by day,C/anywhere,day 30,rmse_mean_static,19.96018671621371
+day by day,C/anywhere,day 30,rmse_median_static,22.26006752147455
+day by day,C/anywhere,day 30,rmse_mean_updated,19.573710741185668
+day by day,C/anywhere,day 30,rmse_median_updated,21.18321352754429
+day by day,C/anywhere,day 35,n_women,568.0
+day by day,C/anywhere,day 35,rmse_model_logged,23.24705818898038
+day by day,C/anywhere,day 35,rmse_model_missed_possible,15.608010959000627
+day by day,C/anywhere,day 35,rmse_mean_static,25.596303859548602
+day by day,C/anywhere,day 35,rmse_median_static,28.839336093919155
+day by day,C/anywhere,day 35,rmse_mean_updated,23.396824897233497
+day by day,C/anywhere,day 35,rmse_median_updated,24.34453224032041
+day by day,C/anywhere,day 40,n_women,463.0
+day by day,C/anywhere,day 40,rmse_model_logged,21.91153367110998
+day by day,C/anywhere,day 40,rmse_model_missed_possible,11.880642596133303
+day by day,C/anywhere,day 40,rmse_mean_static,28.155037456003424
+day by day,C/anywhere,day 40,rmse_median_static,31.777914549758446
+day by day,C/anywhere,day 40,rmse_mean_updated,22.725450941915735
+day by day,C/anywhere,day 40,rmse_median_updated,22.928991711523807
