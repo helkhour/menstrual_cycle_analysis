@@ -1,0 +1,16 @@
+# Versions the work was run with (Python 3.11, macOS, Apple silicon).
+# The authors' environment file (menstrual_cycle_analysis.yml) pins 2021 Linux/CUDA builds
+# and does not install on a Mac. Their model code runs unchanged with the versions below.
+
+# Step 2: data
+numpy==2.4.6
+pandas==3.1.1
+matplotlib==3.11.2
+
+# Step 3: training (the authors' model uses PyTorch and SciPy)
+torch==2.15.0
+scipy==1.17.1
+
+# Only needed to run the authors' own example script, scripts/poisson_model_fit_predict.py
+scikit-learn==1.9.1
+seaborn==0.13.2
