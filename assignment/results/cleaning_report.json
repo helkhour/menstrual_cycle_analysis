@@ -1,0 +1,182 @@
+{
+  "raw_file": "FedCycleData071012.csv",
+  "raw_sha256": "9fa76583129db58af44adb21a0612217b207120fb61d478fb343a61291732a89",
+  "sha256_matches_published_file": true,
+  "flow": [
+    {
+      "rule": "R1",
+      "what": "Raw file: keep woman, cycle number, cycle length, age; check types",
+      "women": 159,
+      "cycles": 1665
+    },
+    {
+      "rule": "R2",
+      "what": "Remove rows that repeat a (woman, cycle number) pair",
+      "women": 159,
+      "cycles": 1649
+    },
+    {
+      "rule": "R3",
+      "what": "Keep each woman's most recent unbroken run of cycle numbers",
+      "women": 159,
+      "cycles": 1649
+    },
+    {
+      "rule": "R4",
+      "what": "Remove cycles shorter than 10 or longer than 90 days",
+      "women": 159,
+      "cycles": 1649
+    },
+    {
+      "rule": "R5",
+      "what": "Keep women with at least 3 cycles",
+      "women": 134,
+      "cycles": 1610
+    },
+    {
+      "rule": "R6",
+      "what": "Mark the last cycle as the target, the earlier ones as history",
+      "women": 134,
+      "cycles": 1610
+    }
+  ],
+  "R2_repeated_rows": {
+    "rows_removed": 16,
+    "women_affected": [
+      "nfp8106",
+      "nfp8107",
+      "nfp8109",
+      "nfp8114"
+    ],
+    "csv_lines_kept": [
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62
+    ],
+    "csv_lines_removed": [
+      499,
+      500,
+      501,
+      502,
+      503,
+      504,
+      505,
+      506,
+      507,
+      508,
+      509,
+      510,
+      511,
+      512,
+      529,
+      530
+    ],
+    "removed_rows_with_same_length": 15,
+    "removed_rows_with_different_length": [
+      {
+        "woman_id": "nfp8107",
+        "cycle_number": 2,
+        "length_kept": 27,
+        "length_removed": 26,
+        "csv_line_kept": 53,
+        "csv_line_removed": 503
+      }
+    ]
+  },
+  "R3_numbering": {
+    "breaks_found": 0,
+    "women_with_a_break": 0,
+    "women_whose_record_does_not_start_at_cycle_1": 0,
+    "cycles_removed": 0
+  },
+  "R4_implausible_lengths": {
+    "too_short": 0,
+    "too_long": 0
+  },
+  "R5_minimum_cycles": {
+    "women_removed": 25,
+    "cycles_removed": 39
+  },
+  "summary": {
+    "women": 134,
+    "cycles": 1610,
+    "cycles_per_woman": {
+      "n": 134,
+      "mean": 12.014925373134329,
+      "sd": 6.496945580354526,
+      "median": 12.0,
+      "min": 3.0,
+      "max": 45.0
+    },
+    "cycle_length_days": {
+      "n": 1610,
+      "mean": 29.267701863354038,
+      "sd": 3.860013210713506,
+      "median": 28.5,
+      "min": 18.0,
+      "max": 54.0
+    },
+    "age_years": {
+      "n": 114,
+      "mean": 31.228070175438596,
+      "sd": 5.587652455158033,
+      "median": 31.0,
+      "min": 21.0,
+      "max": 43.0
+    },
+    "women_with_age": 114,
+    "women_aged_21_to_33": 73,
+    "history_cycles_per_woman": {
+      "n": 134,
+      "mean": 11.014925373134329,
+      "sd": 6.496945580354526,
+      "median": 11.0,
+      "min": 2.0,
+      "max": 44.0
+    },
+    "women_with_at_least_11_cycles": 94,
+    "women_with_at_least_28_cycles": 5,
+    "cycles_longer_than_35_days": 113,
+    "cycles_longer_than_45_days": 4,
+    "cycles_shorter_than_21_days": 4,
+    "within_woman_sd_days": {
+      "n": 134,
+      "mean": 2.5494601567575126,
+      "sd": 1.4369646698958816,
+      "median": 2.2342365280406953,
+      "min": 0.7071067811865476,
+      "max": 8.663752423783015
+    },
+    "between_woman_sd_of_means_days": 2.8024849326309673,
+    "poisson_implied_sd_days": 5.40996320351202,
+    "median_cld_days": {
+      "n": 134,
+      "mean": 2.5111940298507465,
+      "sd": 1.5911720958969466,
+      "median": 2.0,
+      "min": 0.0,
+      "max": 9.0
+    },
+    "target_length_days": {
+      "n": 134,
+      "mean": 29.34328358208955,
+      "sd": 3.9719022120558862,
+      "median": 28.0,
+      "min": 24.0,
+      "max": 54.0
+    }
+  }
+}
