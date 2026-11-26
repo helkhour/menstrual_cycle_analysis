@@ -1,0 +1,11 @@
+		Epoch 0/1000.0 with per-batch average loss=2799.827059590279
+		Epoch 10/1000.0 with per-batch average loss=2772.599153146559
+	Model trained after 19 epochs with per-batch average loss=138316.64738570698
+Model predicted cycle-lengths at day 0
+[22.9632652  24.19403768 28.35446336 ... 21.45230262 23.77813399
+ 22.48497653]
+Model predicted cycle-lengths at day 20
+[26.99526551 27.42871165 30.2012095  ... 26.56243667 27.85433582
+ 28.66035881]
+FINISHED!
+exit code 0, 15 seconds
