@@ -42,7 +42,7 @@ An example of the cleaned records is in [the report](REPORT.md#2-which-data-i-us
 
 ### 2.3 The cleaned data
 
-We end up with the following clean data: 134 women and 1,610 cycles. Values are n, or mean ± standard deviation, median.
+I end up with the following clean data: 134 women and 1,610 cycles. Values are n, or mean ± standard deviation, median.
 
 | Summary statistic | Cleaned Fehring data | Paper, selected cohort (first 11 cycles) |
 | --- | --- | --- |
@@ -141,7 +141,7 @@ These four numbers are easier to read as three quantities, which I use in all th
 
 To train the model on my data, I ran the authors' code without changing any of their files.
 
-The only thing I had to add is a way to use histories of different lengths. The authors' functions take a table with one row per person and the same number of cycles for everyone: the paper uses 10 cycles for every user. Our women have between 2 and 44 history cycles, and the brief asks to use all of them. So I wrote [`assignment/ragged.py`](assignment/ragged.py), which calls the authors' functions like this:
+The only thing I had to add is a way to use histories of different lengths. The authors' functions take a table with one row per person and the same number of cycles for everyone: the paper uses 10 cycles for every user. My women have between 2 and 44 history cycles, and the brief asks to use all of them. So I wrote [`assignment/ragged.py`](assignment/ragged.py), which calls the authors' functions like this:
 
 1. Group the women by number of history cycles. Each group is a table with the same number of cycles for everyone, which the authors' functions accept.
 2. Draw the candidate pairs (λ, π) once, with the authors' function `draw_params`.
@@ -169,9 +169,9 @@ Before training, I reapply two cleaning rules, because merging cycles changes th
 
 **The authors' rule.** Stop when two consecutive training losses differ by less than 0.0001 × the loss, or after 1,000 epochs.
 
-**What it does on our data.** On the clean data, five runs stopped after 29, 5, 15, 6 and 24 epochs. The spread between women was still 5.2 to 5.3 days. Its start value is 5.5 days and its value after full training is 2.3 days. So the rule stops training when the model has barely moved from its start values. The same happens on the data with missed logs (3 to 15 epochs).
+**What it does on my data.** On the clean data, five runs stopped after 29, 5, 15, 6 and 24 epochs. The spread between women was still 5.2 to 5.3 days. Its start value is 5.5 days and its value after full training is 2.3 days. So the rule stops training when the model has barely moved from its start values. The same happens on the data with missed logs (3 to 15 epochs).
 
-**Why.** The training loss is computed with random draws, so it changes from one step to the next even when the four numbers do not move. On our data this noise is about 0.8, and the stop threshold is about 0.3. Two consecutive losses are closer than the threshold by chance within a few steps. In the authors' example one epoch contains 50 optimisation steps, so the same rule stops after 950 steps. With 134 women one epoch is one step.
+**Why.** The training loss is computed with random draws, so it changes from one step to the next even when the four numbers do not move. On my data this noise is about 0.8, and the stop threshold is about 0.3. Two consecutive losses are closer than the threshold by chance within a few steps. In the authors' example one epoch contains 50 optimisation steps, so the same rule stops after 950 steps. With 134 women one epoch is one step.
 
 **What I use instead.** The same tolerance, applied to a loss that has no noise.
 
@@ -293,7 +293,7 @@ The real data has no labels for missed logs, so I can only verify which starts w
 
 Scripts: [`assignment/evaluate.py`](assignment/evaluate.py) makes the predictions. [`assignment/report_evaluation.py`](assignment/report_evaluation.py) computes the errors. All tables: [`assignment/results/evaluation/summary.md`](assignment/results/evaluation/summary.md).
 
-1. **Datasets.** The 81 datasets of Step 3: the clean data (A), and scenarios B and C with 2 variants × 20 seeds each.
+1. **Datasets.** The 81 datasets of section 3: the clean data (A), and scenarios B and C with 2 variants × 20 seeds each.
 2. **History and target.** For each woman, the target is her last recorded cycle. Her history is all her earlier recorded cycles. No method receives the target.
 3. **Five methods.**
 
@@ -306,7 +306,7 @@ Scripts: [`assignment/evaluate.py`](assignment/evaluate.py) makes the prediction
 | Model (missed possible) | The model, allowing a missed log in the next cycle (s ≥ 0). |
 
 4. **How the model predicts.**
-   - It uses the four numbers fitted in Step 3 on the same dataset. They were fitted on histories only.
+   - It uses the four numbers fitted in section 3 on the same dataset. They were fitted on histories only.
    - It uses the authors' `predict()` on its per-day path, at day 0. The other path of `predict()` multiplies the prediction by (1 − π), which makes it about 2 days too low when the mean missed-log probability is 0.09. The per-day path is also the one the authors' evaluation script uses.
    - It uses 20,000 draws of (λ, π). The repository's config uses 500. I measured the effect in the case without missed logs, where the exact prediction is known: with 500 draws the prediction of one woman can be off by up to 0.4 day, with 20,000 draws by less than 0.1 day.
 5. **Error measures.** RMSE, as the brief asks. Also the mean absolute error, the median absolute error, the bias (mean of prediction − target), and the share of predictions within 1, 2 and 3 days of the target.
@@ -408,10 +408,10 @@ The whole gain comes from the women who have a missed log in their history. For 
 | Fit | Fitted numbers | RMSE mean | RMSE model (logged) | Difference | RMSE model (missed possible) | Difference |
 | --- | --- | ---: | ---: | --- | ---: | --- |
 | The authors' `fit()` exactly as configured | Stopped after 15 epochs. Spread between women 5.28, missed-log probability 0.069 | 3.11 | 3.11 | −0.00 [−0.14, 0.11] | 3.53 | +0.42 [0.18, 0.69] |
-| Our fit | 1,750 epochs. Spread between women 2.43, missed-log probability 0.0004 | 3.11 | 3.20 | +0.09 [−0.27, 0.40] | 3.20 | +0.09 [−0.26, 0.40] |
+| My fit | 1,750 epochs. Spread between women 2.43, missed-log probability 0.0004 | 3.11 | 3.20 | +0.09 [−0.27, 0.40] | 3.20 | +0.09 [−0.26, 0.40] |
 
 - With the authors' code and settings unchanged, training stops after 15 epochs (section 3.3). The model keeps a missed-log probability of 0.07 that the data does not support. Its version "missed possible" then predicts 1.7 days too long and is worse than the mean.
-- With our fit, no detectable difference.
+- With my fit, no detectable difference.
 
 **Shortened histories.** Same 94 women, same targets, same fitted numbers. Each method receives only the last 1, 2, 3, 5 or 10 cycles of the history.
 

@@ -41,6 +41,3 @@
 - The results describe a particular group of Clue users. The 1.6-day RMSE mentioned in the paper comes from a separate study of athletes, on standard cycles only.
 - Other things I’d want to look at are stress, changes in contraception and symptoms the person already tracks.
 
-## AI use
-
-- I used Claude Code to organise my reading notes and Codex to edit them and check the study details and numbers against the paper.
