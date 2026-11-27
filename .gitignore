@@ -15,7 +15,4 @@ assignment/data/processed/
 assignment/results/training/train.log
 assignment/results/evaluation/evaluate.log
 
-# Check scripts stay on my computer, not in the repository.
-assignment/tests/
-
 .DS_Store

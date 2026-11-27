@@ -267,4 +267,13 @@ I would suggest the following. The first two points are about the evaluation, th
 - Ideation + initial research: Claude Fable 5.2 + GPT Astra 6.2
 - Planning of the coding implementation: Claude Fable 5.2
 - Codebase implemented by Claude Opus 5.5
-- Grammar review of my report: Claude Opus 5.5 
+- Grammar review of my report: Claude Opus 5.5
+
+I checked the code
+
+- **Against the authors' code.** On a table where both apply, my training loss equals the authors' loss exactly.
+- **Against a known answer.** I trained on simulated people whose numbers I had chosen, and the model found them again (a mean cycle of 29.95 days for a true value of 30.00). On the original data, the model's prediction equals the exact formula for all 134 women, within 0.05 day.
+- **Against a second calculation.** The loss matches an independent SciPy computation, and the mean baseline is recomputed without my code.
+- **Against leaks.** A check confirms that the cycle to predict never reaches any method.
+
+These checks are in `assignment/tests/`.
