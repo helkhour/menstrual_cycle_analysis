@@ -228,7 +228,7 @@ Because the calculations are relatively simple, I would implement them directly 
 
 ### Performance and daily updates
 
-I tested the authors' code on my laptop (MacBook Pro, Apple M5 Pro chip with 15 cores, 24 GB of memory, macOS 26.4.1). For a woman with 12 recorded cycles, calculating predictions for days 0 to 89 took between 25 and 45 milliseconds using 20,000 sampled parameter pairs and allowing for missed logs. I have not tested it on an iPhone. My rough estimate for an iPhone 16 (A18 chip, 8 GB of memory) is 50 to 100 milliseconds, so the computation should be manageable.
+I tested the authors' code on my laptop (MacBook Pro, Apple M5 Pro chip with 15 cores, 24 GB of memory, macOS 26.4.1). For a woman with 12 recorded cycles, calculating predictions for days 0 to 89 took between 25 and 45 milliseconds using 20,000 sampled parameter pairs and allowing for missed logs. I have not tested it on an iPhone, but an estimate for an iPhone 16 (A18 chip, 8 GB of memory) is 50 to 100 milliseconds, so the computation should be manageable.
 
 The prediction needs to change whenever a new period start is logged, but also as more days pass without a log. In the paper, the prediction is updated every day in this way. This daily update does not need a new calculation each day: the prediction for a given day depends only on the user's history and on the number of days since the last logged period start. Since iOS does not guarantee daily background execution, I would calculate and store the predictions for all the coming days in advance, each time a period start is logged. When the user opens the app, it displays the prediction stored for the current day, so the prediction still changes from one day to the next.
 
