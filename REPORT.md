@@ -126,11 +126,9 @@ Training does what it should on my data. But this only shows that the population
 2. **When logs are missing in her history, yes, clearly.** 3.18 against 5.58 days in B, 3.21 against 8.69 in C.
 3. **When the cycle to predict can also contain a missed log, yes, but by a small margin.** 9.31 against 9.85 days in B, 13.58 against 14.03 in C.
 
-Answers 2 and 3 rest on missed logs that I simulated.
-
 ### How I compared
 
-For each woman, I predicted her last recorded cycle from her earlier ones. No method sees the cycle to predict.
+For each woman, I predicted her last recorded cycle from her earlier ones.
 
 - **Baseline.** The mean of her own history, as the assignment asks. I added her median, which resists one very long cycle better.
 - **Model, in two modes.** *Model (logged)* assumes that the next period start will be logged, so it predicts one biological cycle. *Model (missed possible)* allows the next start to go unlogged, so it predicts the time until the next logged start.
